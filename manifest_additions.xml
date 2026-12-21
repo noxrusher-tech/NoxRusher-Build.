@@ -1,0 +1,11 @@
+<!-- ===== AndroidManifest.xml do JOGO: adicione exatamente isto ===== -->
+
+<!-- 1) junto das outras <uses-permission> (fora de <application>) -->
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+
+<!-- 2) dentro de <application> ... </application> -->
+<service
+    android:name="com.android.support.Launcher"
+    android:enabled="true"
+    android:exported="false"
+    android:stopWithTask="true"/>
